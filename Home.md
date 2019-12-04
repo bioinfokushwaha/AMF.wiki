@@ -1,6 +1,4 @@
-Welcome to the AMF wiki!
-
-**Project I: Arbuscular mycorrhizal fungal diversity and community composition under long-term organic and conventional farming affected by reduced summer precipitation.**
+# **Project I: Arbuscular mycorrhizal fungal diversity and community composition under long-term organic and conventional farming affected by reduced summer precipitation.**
 
 * we examined 48 samples <br>
 * single-molecule real time (SMRT) DNA sequencing was performed, 1.5kb long fragment (part of SSU and LSU, and entire ITS region) was amplified <br>
